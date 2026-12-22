@@ -2,6 +2,7 @@ title: Andrea Riccio
 timezone: Europe/Rome
 exclude:
   - README.md
+  - CLAUDE.md
   - nitsch
   - "l'aquila"
 collections:
